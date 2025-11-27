@@ -4,6 +4,10 @@
 #include <string>
 #include <iostream>
 
+const std::string DEBUG  = "\033[1;34m";
+const std::string GREEN  = "\033[1;32m";
+const std::string WHITE  = "\033[0m";
+const std::string RED = "\033[31m";
 
 /**
  * Weird exercise, basically they want us to run some basic inheritence member funcitons with and 

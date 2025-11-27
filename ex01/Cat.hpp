@@ -13,8 +13,7 @@ class Cat : public Animal
         Brain* catBrain;
     public:
         Cat();
-        Cat(const Cat& other);
-        Cat& operator=(const Cat& other);
+        Cat(const Cat& deepCopy);
         ~Cat();
         void makeSound() const;
 
