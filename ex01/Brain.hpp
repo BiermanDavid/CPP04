@@ -13,7 +13,7 @@ class Brain
         {
             std::cout << "Brain Created" << std::endl;
             for (int i = 0; i < 100; ++i)
-                ideas[i] = "The Cat thinks of the number " + std::to_string(i);
+                ideas[i] = std::to_string(i);
         }
         ~Brain()
         {

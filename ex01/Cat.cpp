@@ -21,5 +21,5 @@ Cat::~Cat()
 void Cat::makeSound() const
 {
     std::random_device random_number;
-    std::cout << "Meow, " << catBrain->getIdea(random_number() % 100) <<std::endl;
+    std::cout << "MEOW, the Cat thinks of the number " << catBrain->getIdea(random_number() % 100) <<std::endl;
 }

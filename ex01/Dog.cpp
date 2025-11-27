@@ -14,5 +14,5 @@ Dog::~Dog()
 void Dog::makeSound() const
 {
     std::random_device random_number;
-    std::cout << "WOOF, " << dogBrain->getIdea(random_number() % 100) <<std::endl;
+    std::cout << "WOOF, the Dog thinks of the number " << dogBrain->getIdea(random_number() % 100) <<std::endl;
 }
