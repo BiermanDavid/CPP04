@@ -8,19 +8,9 @@
 class Cat : public Animal
 {
     public:
-        Cat() : Animal()
-        {
-            type = "Cat";
-            std::cout << type << " Object Created" << std::endl;
-        }
-        ~Cat()
-        {
-            std::cout << type << " Object Destroyed" << std::endl;
-        }
-        void makeSound() const
-        {
-            std::cout << "Meow" << std::endl;
-        }
+        Cat();
+        ~Cat();
+        void makeSound() const;
 };
 
 #endif

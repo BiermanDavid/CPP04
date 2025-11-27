@@ -22,25 +22,10 @@ class Animal
         std::string type = "Animal";
 
     public:
-        Animal()
-        {
-            std::cout << "Animal Object Created" << std::endl;
-        }
-        virtual ~Animal()
-        {
-            std::cout << "Animal Object Destroyed" << std::endl;
-        }
-        virtual void makeSound() const
-        {
-            std::cout << "Unknown Animal Sound" << std::endl;
-        }
-        std::string getType() const
-        {
-            std::cout << "getType Member Function Called for ";
-            return(type);
-        }
-
-
+        Animal();
+        virtual ~Animal();
+        virtual void makeSound() const;
+        std::string getType() const;
 };
 
 #endif
